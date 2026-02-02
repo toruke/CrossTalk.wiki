@@ -4,7 +4,7 @@
 * **Nom du groupe :** CrossTalk
 * **Logo :** 
 
-![Logo](https://media.discordapp.net/attachments/1467862253285146625/1467862849845198848/1770036170023.png?ex=6981ed4e&is=69809bce&hm=dcb488ad41e3c377b42ed97acf1c853aff1b298ebe3f85fa720dd581d95a4e71&=&format=webp&quality=lossless&width=693&height=693)
+![Logo](https://media.discordapp.net/attachments/1428739658585604290/1467878788783411363/crosstalk.png?ex=6981fc27&is=6980aaa7&hm=af2fc1f8c3a36451f4b8a0d86c0f1c17b7eb4a9f35a90dfb504bba9d87c8d088&=&format=webp&quality=lossless&width=775&height=693)
 
 ##  Outils de Travail
 * **Communication :** Teams et Discord
