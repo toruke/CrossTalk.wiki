@@ -28,10 +28,13 @@
 ### Switches
 * [Configuration Switch L2](Configuration-Switch-L2)
 
+---
+## Machine Virtuel
+
 ### Firewalls
 * [Firewall hyps01](Firewall-hyps01)
+* [Firewall hyps02](Firewall-hyps02)
 
 ---
-
 ## 🔗 Liens Utiles
 * [[Repository GitHub](https://github.com/toruke/CrossTalk)](https://github.com/toruke/CrossTalk)
