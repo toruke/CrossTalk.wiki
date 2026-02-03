@@ -58,7 +58,7 @@ vlan 99
 
 "interface pour relier les switch entre eux"
 
-interface range fa0/23-24
+interface range g0/1-2
  switchport mode trunk
  switchport trunk allowed vlan 10,20,40,99
 </pre>
