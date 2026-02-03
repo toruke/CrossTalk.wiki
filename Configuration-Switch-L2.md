@@ -1,5 +1,7 @@
 # troubleshoot, détection de port
 
+Utiliser PuTTY pour avoir accès au configuration du switch 
+
 Pour pouvoir avoir accès au switch il faut installer un pilote [ATEN](https://oemdrivers.com/usb-aten-uc232a)
 
 Grace à ca on peut avoir accès au port COM qu'on utilisera dans PuTTY pour pouvoir accéder au switch
@@ -51,4 +53,9 @@ vlan 40
  name DMZ
 vlan 99
  name IT
+
+"
+interface range fa0/23-24
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20,40,99
 </pre>
