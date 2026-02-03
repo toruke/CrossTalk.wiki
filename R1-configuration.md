@@ -2,6 +2,7 @@ https://cyberopti.com/se-connecter-switch-routeur-cisco/
 
 commande a retenir : `picocom /dev/ttyUSB0 -b 9600`
 
+```cisco
 Building configuration...
 
 Current configuration : 1842 bytes
@@ -100,6 +101,7 @@ line vty 0 4
  exec-timeout 5 0
  login local
  transport input ssh
+```
 
 ## 🔌 **Interfaces configurées**
 
