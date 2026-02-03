@@ -23,6 +23,8 @@ Lorsqu'on appuie sur open on à accès au switch
 <pre>en
 conf t
 hostname L2-01
+no ip domain-lookup
+
 
 line console 0
      logging synchronous
@@ -33,42 +35,42 @@ service password-encryption
 
 spanning-tree mode rapid-pvst
 
+--SSH--
 crypto key generate rsa
 1024
-
 ip ssh version 2
 
+--VTY--
 line vty 0 15
-login
-transport input ssh
+  login
+  transport input ssh
+  exit
 
-"creation des Vlan"
-
+--creation des Vlan--
 vlan 10
  name VISITEUR
 vlan 20
  name DEVELOPPEUR
-vlan 30
- name SERVERS
 vlan 40
  name DMZ
 vlan 99
  name IT
+vlan 999
+ name NATIVE
 
-"associer les interface"
+--associer les interface--
 
 "interface pour relier les switch entre eux"
-
 interface range g0/1-2
  switchport mode trunk
  switchport trunk allowed vlan 10,20,40,99
  switchport nonegotiate
  switchport trunk native vlan 999
+ exit
 
 
 
 "interface vlan 10- VISITEUR"
-
 int range fa0/1-12
  switchport mode access
  switchport access vlan 10
@@ -77,10 +79,9 @@ int range fa0/1-12
  switchport port-security maximum 1
  switchport port-security violation restrict
  switchport port-security mac-address sticky
-
+ exit
 
 "interface vlan 20- DEVELOPPEUR"
-
 int range fa0/13-16
  switchport mode access
  switchport access vlan 20
@@ -89,16 +90,17 @@ int range fa0/13-16
  switchport port-security maximum 1
  switchport port-security violation restrict
  switchport port-security mac-address sticky
+ exit
 
 "interface vlan 40- DMZ"
-
 int range fa0/17-20
- switchport mode access
- switchport access vlan 40
- spanning-tree portfast
+ switchport mode trunk
+ switchport trunk allowed vlan 40
+ switchport nonegotiate
+ switchport trunk native vlan 999
+ exit
 
 "interface vlan 99- IT"
-
 int range fa0/21-24
  switchport mode access
  switchport access vlan 99
