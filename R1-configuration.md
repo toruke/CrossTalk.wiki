@@ -19,15 +19,9 @@ hostname R1
 boot-start-marker
 boot-end-marker
 !
-!
-!
 no aaa new-model
 dot11 syslog
 ip source-route
-!
-!
-!
-!         
 !
 ip cef
 multilink bundle-name authenticated
