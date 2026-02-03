@@ -15,3 +15,9 @@ Une fois le port COM visible, dans PuTTY on sélectionne Serial --> COM5 (nom du
 Lorsqu'on appuie sur open on à accès au switch
 
 <img width="708" height="475" alt="image" src="https://github.com/user-attachments/assets/1f2d5fe8-e156-41f5-b61f-73729cc0070f" />
+
+# Configuration du Switch L2-01
+
+en
+conf t
+hostname L2-01
