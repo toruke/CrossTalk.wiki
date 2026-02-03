@@ -35,7 +35,7 @@
 
 ### Rapport générale journalier  02 février 2026 
 
-Pour bien démarrer le projet, nous avons commencé par définir nos règles de fonctionnement à travers une charte de groupe. Ce document nous a permis de fixer les horaires et la répartition des rôles pour la semaine. Nous avons également validé notre identité : notre groupe s’appelle désormais **Crosstalk.** Dans la foulée, nous avons créé notre logo et fait l’acquisition d'un nom de domaine dédié afin de rendre nos futurs services web et mails plus professionnels.
+Pour bien démarrer le projet, nous avons commencé par définir nos règles de fonctionnement à travers une charte de groupe. Ce document nous a permis de fixer les horaires et la répartition des rôles pour la semaine. Nous avons également validé notre identité : notre groupe s’appelle désormais **Crosstalk.** Dans la foulée, nous avons créé notre logo et fait l’acquisition d'un nom de domaine dédié acquis dans OVH.
 
 ####  Pôle Réseau et Virtualisation
 
