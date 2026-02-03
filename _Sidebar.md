@@ -1,39 +1,39 @@
 # CrossTalk Wiki
 
 ## 📋 Documentation Projet
-* [Home](Home)
-* [01 - Charte et Identité](01_Charte_et_Identité)
-* [02 - Résumé Journalier](02_Resume_Journalier)
-* [03 - Timesheet](03_Timesheet)
+* [**Home**](Home)
+* [**01 - Charte et Identité**](01_Charte_et_Identité)
+* [**02 - Résumé Journalier**](02_Resume_Journalier)
+* [**03 - Timesheet**](03_Timesheet)
 
 ---
 
 ## 🗺️ Infrastructure Réseau
-* [04 - Topologie Réseau](04_Topologie_Reseau)
-* [Liste des équipements](Liste-des-equipements)
+* [**04 - Topologie Réseau**](04_Topologie_Reseau)
+* [**Liste des équipements**](Liste-des-equipements)
 
 ---
 
 ## 🖥️ Hyperviseurs Proxmox
-* [Proxmox - Hyps01](Proxmox-‐-Hyps01)
-* [Proxmox - Hyps02](Proxmox-‐-Hyps02)
+* [**Proxmox - Hyps01**](Proxmox-‐-Hyps01)
+* [**Proxmox - Hyps02**](Proxmox-‐-Hyps02)
 
 ---
 
 ## 🔧 Équipements Réseau
 
 ### Routeurs
-* [R1 Configuration](R1-configuration)
+* [**R1 Configuration**](R1-configuration)
 
 ### Switches
-* [Configuration Switch L2](Configuration-Switch-L2)
+* [**Configuration Switch L2**](Configuration-Switch-L2)
 
 ---
 ## ☁️Machine Virtuel
 
 ### 🧱Firewalls
-* [Firewall hyps01](Firewall-hyps01)
-* [Firewall hyps02](Firewall-hyps02)
+* [**Firewall hyps01**](Firewall-hyps01)
+* [**Firewall hyps02**](Firewall-hyps02)
 
 ---
 ## 🔗 Liens Utiles
