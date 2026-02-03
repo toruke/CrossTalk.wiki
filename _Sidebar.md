@@ -29,9 +29,9 @@
 * [Configuration Switch L2](Configuration-Switch-L2)
 
 ---
-## Machine Virtuel
+## ☁️Machine Virtuel
 
-### Firewalls
+### 🧱Firewalls
 * [Firewall hyps01](Firewall-hyps01)
 * [Firewall hyps02](Firewall-hyps02)
 
