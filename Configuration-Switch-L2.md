@@ -31,7 +31,8 @@ line console 0
 
 service password-encryption
 
-ip domain-name crosstalk.local
+spanning-tree mode rapid-pvst
+
 crypto key generate rsa
 1024
 
@@ -61,4 +62,39 @@ vlan 99
 interface range g0/1-2
  switchport mode trunk
  switchport trunk allowed vlan 10,20,40,99
+ switchport nonegotiate
+ switchport trunk native vlan 999
+
+
+
+"interface vlan 10- VISITEUR"
+
+int range fa0/1-12
+ switchport mode access
+ switchport access vlan 10
+ spanning-tree portfast
+
+
+"interface vlan 20- DEVELOPPEUR"
+
+int range fa0/13-16
+ switchport mode access
+ switchport access vlan 20
+ spanning-tree portfast
+
+"interface vlan 40- DMZ"
+
+int range fa0/17-20
+ switchport mode access
+ switchport access vlan 40
+ spanning-tree portfast
+
+"interface vlan 99- IT"
+
+int range fa0/21-24
+ switchport mode access
+ switchport access vlan 99
+ spanning-tree portfast
+
+
 </pre>
