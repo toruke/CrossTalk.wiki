@@ -73,6 +73,10 @@ int range fa0/1-12
  switchport mode access
  switchport access vlan 10
  spanning-tree portfast
+ switchport port-security
+ switchport port-security maximum 1
+ switchport port-security violation restrict
+ switchport port-security mac-address sticky
 
 
 "interface vlan 20- DEVELOPPEUR"
@@ -81,6 +85,10 @@ int range fa0/13-16
  switchport mode access
  switchport access vlan 20
  spanning-tree portfast
+ switchport port-security
+ switchport port-security maximum 1
+ switchport port-security violation restrict
+ switchport port-security mac-address sticky
 
 "interface vlan 40- DMZ"
 
@@ -95,6 +103,10 @@ int range fa0/21-24
  switchport mode access
  switchport access vlan 99
  spanning-tree portfast
+ switchport port-security
+ switchport port-security maximum 1
+ switchport port-security violation restrict
+ switchport port-security mac-address sticky
 
 
 </pre>
