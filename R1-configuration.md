@@ -34,17 +34,10 @@ multilink bundle-name authenticated
 !
 crypto pki token default removal timeout 0
 !
-!
-!
-!
 license udi pid CISCO1841 sn FCZ14169041
-username admin secret 4 AKZSv.zM.F4mCEGYy7LqSbWBzyGVrmeLWfaQCrGTCcU
-!
+username admin xxx
 !
 ip ssh version 2
-!
-!
-!
 !
 interface FastEthernet0/0
  description LAN
