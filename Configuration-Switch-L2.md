@@ -54,7 +54,10 @@ vlan 40
 vlan 99
  name IT
 
-"
+"associer les interface"
+
+"interface pour relier les switch entre eux"
+
 interface range fa0/23-24
  switchport mode trunk
  switchport trunk allowed vlan 10,20,40,99
