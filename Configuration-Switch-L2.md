@@ -18,6 +18,37 @@ Lorsqu'on appuie sur open on à accès au switch
 
 # Configuration du Switch L2-01
 
-en
+<pre>en
 conf t
 hostname L2-01
+
+line console 0
+     logging synchronous
+     login 
+     exit
+
+service password-encryption
+
+ip domain-name crosstalk.local
+crypto key generate rsa
+1024
+
+ip ssh version 2
+
+line vty 0 15
+login
+transport input ssh
+
+"creation des Vlan"
+
+vlan 10
+ name VISITEUR
+vlan 20
+ name DEVELOPPEUR
+vlan 30
+ name SERVERS
+vlan 40
+ name DMZ
+vlan 99
+ name IT
+</pre>
