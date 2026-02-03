@@ -35,6 +35,7 @@
 
 ### Rapport générale journalier  02 février 2026 
 
+Pour bien démarrer le projet, nous avons commencé par définir nos règles de fonctionnement à travers une charte de groupe. Ce document nous a permis de fixer les horaires et la répartition des rôles pour la semaine. Nous avons également validé notre identité : notre groupe s’appelle désormais **Crosstalk.** Dans la foulée, nous avons créé notre logo et fait l’acquisition d'un nom de domaine dédié afin de rendre nos futurs services web et mails plus professionnels.
 
 ####  Pôle Réseau et Virtualisation
 
@@ -46,7 +47,7 @@ Le travail de conception s'est concentré sur la transition d'une vue logique ve
 
 Réflexion : La réflexion sur l'architecture du Datacenter a mis en évidence la nécessité d'isoler strictement la partie "Management" du reste du réseau pour des raisons de sécurité. Pour ce faire, nous prévoyons au moins deux connexions physiques vers Proxmox : une dédiée exclusivement à la gestion de l'hyperviseur via un switch de contrôle et une autre pour le transit des données applicatives.
 
-**Feedback de la Présentation**
+**==>Feedback de la Présentation**
 
 Lors de la revue de projet, les enseignants ont apporté des précisions cruciales sur la sécurisation de la DMZ, rappelant qu'aucune connexion ne doit être initiée de la DMZ vers l'intérieur du réseau. Pour permettre l'authentification sans compromettre la sécurité, la mise en place d'un contrôleur de domaine en lecture seule (RODC) dans la DMZ a été préconisée, les informations devant impérativement provenir de l'intérieur vers l'extérieur. De plus, il nous a été conseillé de raccorder le Datacenter directement aux switchs de distribution pour éviter les points de défaillance et d'utiliser des interfaces sans adresse IP sur l'hôte Proxmox pour masquer l'hyperviseur sur le réseau WAN.
 ####  Développement Web et DMZ
@@ -57,10 +58,6 @@ La zone démilitarisée (DMZ) a été structurée pour accueillir les services e
 
 La journée s'est achevée par une réunion de coordination avec le Groupe D à 17h00. Les deux équipes ont convenu un objectifs commun sur la mise en place d'un tunnel VPN pour assurer la connectivité inter-sites mercredi après-midi. 
 Une réflexion est également en cours sur la création d'une forêt Active Directory commune entre les deux groupes.  
-
----
-
-**Cette mise en forme vous convient-elle pour l'intégration dans votre Wiki ? Souhaitez-vous que je prépare maintenant le rapport pour la matinée du 3 février ?**
 
 ---
 
