@@ -145,4 +145,5 @@ Route par défaut : `0.0.0.0/0 → 193.190.65.81` (votre passerelle Internet)
 - Version IOS : 15.1
 - Logs avec horodatage
 - CEF (Cisco Express Forwarding) activé
-- Pas de chiffrement des mots de passe dans le fichier de config (sauf pour l'utilisateur admin)
+- ⚠️Pas de chiffrement des mots de passe dans le fichier de config (sauf pour l'utilisateur admin)⚠️
+
