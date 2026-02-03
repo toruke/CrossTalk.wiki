@@ -33,6 +33,35 @@
 | Schoonyans Ann-Lore      |                     |                   |                                                            |       |                |
 | Pierrard Marie      |                     |                   |                                                            |       |                |
 
+### Rapport générale journalier  02 février 2026 
+
+
+####  Pôle Réseau et Virtualisation
+
+La phase opérationnelle a débuté par la mise en service du matériel physique en se familiarisant avec celui-ci, incluant l'installation de l'environnement de virtualisation Proxmox sur deux serveurs dédiés. L'équipe a procédé au déploiement du firewall Pfsense, lequel est désormais fonctionnel avec une interface réseau configurée sur une adresse IP publique, bien que certains réglages de flux restent à finaliser. L'objectif technique immédiat est d'assurer une connectivité internet stable pour permettre au groupe de travailler sur l'infrastructure en parallèle de sa construction.
+
+####  Architecture et Schémas Techniques
+
+Le travail de conception s'est concentré sur la transition d'une vue logique vers une vue physique détaillée. 
+
+Réflexion : La réflexion sur l'architecture du Datacenter a mis en évidence la nécessité d'isoler strictement la partie "Management" du reste du réseau pour des raisons de sécurité. Pour ce faire, nous prévoyons au moins deux connexions physiques vers Proxmox : une dédiée exclusivement à la gestion de l'hyperviseur via un switch de contrôle et une autre pour le transit des données applicatives.
+
+**Feedback de la Présentation**
+
+Lors de la revue de projet, les enseignants ont apporté des précisions cruciales sur la sécurisation de la DMZ, rappelant qu'aucune connexion ne doit être initiée de la DMZ vers l'intérieur du réseau. Pour permettre l'authentification sans compromettre la sécurité, la mise en place d'un contrôleur de domaine en lecture seule (RODC) dans la DMZ a été préconisée, les informations devant impérativement provenir de l'intérieur vers l'extérieur. De plus, il nous a été conseillé de raccorder le Datacenter directement aux switchs de distribution pour éviter les points de défaillance et d'utiliser des interfaces sans adresse IP sur l'hôte Proxmox pour masquer l'hyperviseur sur le réseau WAN.
+####  Développement Web et DMZ
+
+La zone démilitarisée (DMZ) a été structurée pour accueillir les services exposés, notamment le serveur web, le DNS externe et le reverse proxy chargé de la redirection des flux. Concernant la partie applicative, l'équipe a validé une stack technologique moderne composée de Next.js et Express pour le frontend et le backend, s'appuyant sur PostgreSQL pour la base de données. Le design du frontend a été initié sur Figma afin de générer un prototype cohérent avant l'implémentation finale sous forme de containers Docker.
+
+####  Coordination et Réunion Inter-groupes
+
+La journée s'est achevée par une réunion de coordination avec le Groupe D à 17h00. Les deux équipes ont convenu un objectifs commun sur la mise en place d'un tunnel VPN pour assurer la connectivité inter-sites mercredi après-midi. 
+Une réflexion est également en cours sur la création d'une forêt Active Directory commune entre les deux groupes.  
+
+---
+
+**Cette mise en forme vous convient-elle pour l'intégration dans votre Wiki ? Souhaitez-vous que je prépare maintenant le rapport pour la matinée du 3 février ?**
+
 ---
 
 ## Mardi - [03/02]
