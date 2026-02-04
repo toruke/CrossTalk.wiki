@@ -60,16 +60,19 @@ interface FastEthernet0/1
  switchport trunk allowed vlan 10,20,99
  switchport trunk native vlan 999
  switchport mode trunk
+ switchport nonegociate
 
 ```
 ## A rajouter
 
-* domaine
-* clé RSA 
-* SSH v2
-* mot de passe
-* Sécurisation des lignes VTY
-* Sécurisation console
+
+- [ ] Domaine
+- [ ] Clé RSA
+- [ ] SSH v2
+- [ ] Mot de passe
+- [ ] Sécurisation des lignes VTY
+- [ ] Sécurisation console
+
 
 
 
