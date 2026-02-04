@@ -36,7 +36,7 @@ ip ssh version 2
 !
 interface FastEthernet0/0
  description LAN
- ip address 10.0.1.254 255.255.255.0
+ ip address 10.0.0.254 255.255.255.0
  ip nat inside
  ip virtual-reassembly in
  duplex auto
@@ -82,6 +82,7 @@ no ip http server
 no ip http secure-server
 !
 ip nat inside source list 1 interface FastEthernet0/1 overload
+ip nat inside static udp 10.0.0.253 1194 interface f0/1 1194
 ip route 0.0.0.0 0.0.0.0 193.190.65.81
 !
 ip access-list extended WAN_IN
