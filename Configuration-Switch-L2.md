@@ -102,23 +102,6 @@ int range fa0/13-16
  switchport port-security mac-address sticky
  exit
 
-"interface vlan 40- DATACENTER"
-int fa0/19
- switchport mode trunk
- switchport trunk allowed vlan 40
- switchport nonegotiate
- switchport trunk native vlan 999
- exit
-
-
-"interface vlan 100 - DMZ"
-int fa0/17
- switchport mode trunk
- switchport trunk allowed vlan 100
- switchport nonegotiate
- switchport trunk native vlan 999
- exit
-
 
 "interface vlan 99- MGMT"
 int range fa0/21-24
