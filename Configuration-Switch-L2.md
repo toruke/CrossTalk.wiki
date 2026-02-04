@@ -70,7 +70,7 @@ interface range g0/1-2
 
 
 
-"interface vlan 10- VISITEUR"
+"interface vlan 10- GUEST"
 int range fa0/1-12
  switchport mode access
  switchport access vlan 10
@@ -81,7 +81,7 @@ int range fa0/1-12
  switchport port-security mac-address sticky
  exit
 
-"interface vlan 20- DEVELOPPEUR"
+"interface vlan 20- DEV"
 int range fa0/13-16
  switchport mode access
  switchport access vlan 20
@@ -100,7 +100,7 @@ int fa0/17
  switchport trunk native vlan 999
  exit
 
-"interface vlan 99- IT"
+"interface vlan 99- MGMT"
 int range fa0/21-24
  switchport mode access
  switchport access vlan 99
