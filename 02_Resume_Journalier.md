@@ -26,7 +26,7 @@
 | Narcisi Emmanuel       |                     |                   |                                                            |       |                |
 | Diallo Alhssanesanée       |                     |                   |                                                            |       |                |
 | Kwizeria Dorian       |                     |                   |                                                            |       |                |
-| Macedone Raisa-Andreea       |                     |                   |                                                            |       |                |
+| Macedone Raisa-Andreea       |    TOPOLOGIE      |       14-17            |     schéma logique et physique                 |   DES    |      →          |
 | Mayala-Luneko Loyde       |                     |                   |                                                            |       |                |
 | Arens Benjamin      |                     |                   |                                                            |       |                |
 | Vergauwen Sean      |                     |                   |                                                            |       |                |
@@ -72,7 +72,7 @@ Une réflexion est également en cours sur la création d'une forêt Active Dire
 | Narcisi Emmanuel       |                     |                   |                                                            |       |                |
 | Diallo Alhssanesanée       |                     |                   |                                                            |       |                |
 | Kwizeria Dorian       |                     |                   |                                                            |       |                |
-| Macedone Raisa-Andreea       |                     |                   |                                                            |       |                |
+| Macedon Raisa-Andreea       |        CONFIG CONNEXION SWITCH & TOPO LOGIQUE PHYISIQUE    |         8-11 & 13:30-17 |     SUP & DES        |   ✓    |                |
 | Mayala-Luneko Loyde       |                     |                   |                                                            |       |                |
 | Arens Benjamin      |                     |                   |                                                            |       |                |
 | Vergauwen Sean      |                     |                   |                                                            |       |                |
