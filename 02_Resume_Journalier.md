@@ -86,19 +86,19 @@ Une réflexion est également en cours sur la création d'une forêt Active Dire
 
 La journée a débuté par une répartition précise des objectifs pour chaque pôle afin de maintenir la dynamique du projet:
 
-- *Pôle Web :* Boris et Emmanuel ont finalisé la mise en place du frontend avec Next.js.
-- *Pôle Administration & Système :* Sean et Théo ont lancé la modélisation via un schéma UML et débuté le travail sur la base de données (DB) et le backend.
-- *Le Reverse Proxy* a été initialisé, bien qu'il soit en attente de l'intégration finale du contenu web.
-- *Pôle Infrastructure :* Proxmox : Travaux de reconfiguration et mise à jour (up) pour assurer la stabilité.
-- *Réseau Physique :* Raisa s'est chargée de finaliser le schéma physique et d'avancer sur le firewall.
+- *Pôle Web :* Baris et Emmanuel ont finalisé la mise en place du frontend avec Next.js. 
+Emmanuelle a lancé la modélisation via un schéma UML et débuté le travail sur la base de données (DB) et le backend. 
+- *Pôle Administration & Système :* VPN et Proxmox : création du VPN et continuité de l'installation Proxmox 
+- *Le Reverse Proxy* a été initialisé, bien qu'il soit en attente de l'intégration finale du contenu web par Sean.
+- *Pôle Infrastructure :* Schéma physique : Raisa s'est chargée de finaliser le schéma physique et d'avancer sur le firewall.
 - *Switches :* Marie a débuté la configuration des switches de niveau 2 (L2).
-- *Documentation :* Hassan et Loyde ont pris en charge l'organisation du Wiki pour centraliser les connaissances.
+- *Documentation :* Hassan et Loyde ont pris en charge l'organisation du Wiki ainsi que la rédaction des rapports pour centraliser les connaissances et les avancements du projet.
 
 #### 2. Défis Techniques et Résolution de Problèmes
 
 Plusieurs obstacles ont été identifiés, notamment sur la partie routage:
 
-- *Problème de Gateway :* Ben et Allan ont rencontré des difficultés pour établir la connexion internet sur le routeur via pfSense, la passerelle (gateway) ne répondant pas comme prévu.
+- *Problème de Gateway :* Ben et Nathan ont rencontré des difficultés pour établir la connexion internet sur le routeur via pfSense, la passerelle (gateway) ne répondant pas comme prévu.
 
 - *Configuration Switch L3 :* Les premières commandes de sécurisation et d'identité ont été injectées sur les switches Layer 3 (L3), notamment la génération de clés RSA (crypto key generate rsa) et la définition du nom de domaine.
 
@@ -121,18 +121,17 @@ Méthodologie et Réseau
 | Groupe | Avancement |
 | :--- | :--- |
 | **AD / LDAP** | Recherches documentaires sur le **RODC** (Read-Only Domain Controller) terminées. |
-| **Proxmox** | Création de templates de machines virtuelles (VM) prête. |
-| **Web** | Zone DNS configurée , installation des serveurs Windows et intégration API/DB dans le système en cours. |
+| **Proxmox** | Mise en place et configuration des deux pare-feux : définition des plans d’adressage, création de quelques règles de filtrage et déploiement d’un VPN sécurisé pour le travail à distance. Configuration de Proxmox, de la DMZ et du datacenter : création des bridges réseau, attribution des adresses IP. Paramétrage du routeur avec une sécurité de base (telnet désactivé, mdp). Interconnexion des deux pare-feux via des routes statiques, connexion du routeur au premier serveur et mise en place de la connectivité Internet pour l’ensemble de l’infrastructure. |
+| **Web** | Zone DNS configurée , installation des serveurs Windows et intégration API/DB dans le système en cours et création du backend. |
 | **Matériel** | Configuration de base des switches L2 et L3 terminée. |
 
 #### 5. Collaboration Multinationale (Groupe D)
 
-Suite à la réunion entre les deux groupes:
+Suite à la réunion entre les deux groupes, les éléments suivants seront mis en place :
 * **Forêt Active Directory** : Mise en place d'une forêt commune avec deux domaines représentant les deux entreprises respectives.
 * **Interconnexion** : Les infrastructures seront reliées par un tunnel **VPN** pour assurer la communication.
 
 ---
-
 
 
 
