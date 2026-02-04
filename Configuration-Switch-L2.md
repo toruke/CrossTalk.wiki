@@ -2,7 +2,7 @@
 
 Utiliser PuTTY pour avoir accès au configuration du switch 
 
-Pour pouvoir avoir accès au switch il faut installer un pilote [ATEN](https://oemdrivers.com/usb-aten-uc232a)
+Lorsque l'on branche le switch au pc si dans le gestionnaire de périphérique on ne vois pas le port serial (COM), il faut installer un pilote [ATEN](https://oemdrivers.com/usb-aten-uc232a)
 
 Grace à ca on peut avoir accès au port COM qu'on utilisera dans PuTTY pour pouvoir accéder au switch
 
