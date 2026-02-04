@@ -58,6 +58,14 @@ vlan 99
 vlan 999
  name NATIVE
 
+--ip int vlan 99--
+interface vlan 99
+ ip address 10.0.99.20 255.255.255.0
+ no shutdown
+exit
+
+ip default-gateway 10.0.99.1
+
 --associer les interface--
 
 "interface pour relier les switch entre eux"
@@ -115,7 +123,4 @@ int range fa0/21-24
 
 
 A rajouter :
-- l'ip domaine-name
-- Les ip 
-- la default gateway
-- le domaine
+- l'ip domaine-name (pour faire ssh)
