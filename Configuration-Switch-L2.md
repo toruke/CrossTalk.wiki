@@ -112,3 +112,9 @@ int range fa0/21-24
 
 
 </pre>
+
+
+A rajouter :
+- l'ip domaine-name
+- Les ip 
+- la default gateway
