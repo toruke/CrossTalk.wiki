@@ -62,11 +62,11 @@ vlan 999
 
 --ip int vlan 99--
 interface vlan 99
- ip address 10.0.99.20 255.255.255.0
+ ip address 10.2.99.20 255.255.255.0
  no shutdown
 exit
 
-ip default-gateway 10.0.99.1
+ip default-gateway 10.2.99.1
 
 --associer les interface--
 
