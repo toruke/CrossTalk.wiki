@@ -1,11 +1,52 @@
 # Configue
 ## interface 
-- Wan : 10.0.1.252 vtnet1 = vmbr1
-- Lan : 10.0.2.253 vtnet0 = vmbr0
+- Wan : 10.0.0.253 vtnet1 = vmbr1
+- Lan : 10.1.99.253 vtnet0 = vmbr0
 
-gateway = 10.0.1.254 = R1
+gateway = 10.0.0.254 = R1
 
-pool address : 10.0.1.1 - 10.0.1.100
 
 vmbr1 = 10.0.1.252 gateway 10.0.1.254
 vmbr0 = 10.0.2.254
+
+
+## Alias
+
+<pre>
+
+MGMT_net: 10.2.99.0/24
+DMZ_net: 10.1.0.0/16
+DNS_ext_host: 1.1.1.1, 8.8.8.8
+ALL_LAN_net: 10.0.0.0/8
+LAN_USER_net: 10.2.0.0/16
+DATACENT_net: 10.3.0.0/16
+VPN_net: 10.0.3.0/24
+GUEST_net: 10.2.10.0/24
+SRV_MGMT_ip: 10.2.99.10
+ALL_SRV: DMZ_net, DATACENT_net (scraping sur tout les SRV)
+!RFC1918: ALL_LAN_net, 172.16.0.0/12, 192.168.0.0/16 (tout ce qui n'est pas une IP privée)
+SRV_R_PROXY: 10.1.0.12
+SRV_DATA_SQL: 10.3.0.22 (DMZ utilise la DB)
+SRV_DCs: 10.3.0.16, 10.3.0.19
+SRV_MAIL: 10.1.0.16
+
+
+
+MONITORING_AGENTS: TCP 9100, TCP 9188
+LOKI: TCP 3100 
+MGTM_SCRAPE_PROM: TCP 9100,TCP 9182, [TCP 9090]
+MGMT_GRAF: TCP 3000 
+WINDOWS_REMOTE: TCP 3389 (RDP), TCP 5986, TCP 5986 (WinRM) (bureau à distance )
+WEB: TCP 80, TCP 443
+AUTH_DIRECTORY: TCP/UDP 389, 636
+DB_SQL: TCP 587
+FILE_TRANS: TCP 21, 990, 1024-65535
+SSH: TCP 22
+INFRA_CORE: UDP 53, TCP 53 (DNS), UDP 123 (NTP)
+MAIL: SMTP 25, SMTPS 465, IMAP 143, IMAPS 993
+
+<pre>
+
+## RULES
+
+
