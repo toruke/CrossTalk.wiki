@@ -63,7 +63,7 @@ vlan 999
 "interface pour relier les switch entre eux"
 interface range g0/1-2
  switchport mode trunk
- switchport trunk allowed vlan 10,20,40,99
+ switchport trunk allowed vlan 10,20,99,100
  switchport nonegotiate
  switchport trunk native vlan 999
  exit
@@ -92,10 +92,10 @@ int range fa0/13-16
  switchport port-security mac-address sticky
  exit
 
-"interface vlan 40- DMZ"
-int range fa0/17-20
+"interface vlan 100 - DMZ"
+int fa0/17
  switchport mode trunk
- switchport trunk allowed vlan 40
+ switchport trunk allowed vlan 100
  switchport nonegotiate
  switchport trunk native vlan 999
  exit
