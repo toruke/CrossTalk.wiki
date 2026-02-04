@@ -27,6 +27,8 @@
 
 ### Switches
 * [**Configuration Switch L2**](Configuration-Switch-L2)
+* [**Configuration Switch L3**](Configuration-switch-L3)
+
 
 ---
 ## ☁️Machine Virtuel
