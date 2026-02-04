@@ -48,13 +48,13 @@ line vty 0 15
 
 --creation des Vlan--
 vlan 10
- name VISITEUR
+ name GUEST
 vlan 20
- name DEVELOPPEUR
-vlan 40
+ name DEV
+vlan 100
  name DMZ
 vlan 99
- name IT
+ name MGMT
 vlan 999
  name NATIVE
 
