@@ -5,17 +5,24 @@
 hostname L3-01
 ip routing
 
+vlan 10
+ name GUEST
+
+
 vlan 100
- name vlan_DMZ
+ name DMZ
 
 vlan 20
- name vlan_DEV
+ name DEV
 
 vlan 40
- name vlan_DATACENTER
+ name DATACENTER
 
 vlan 99
- name vlan_MGMT
+ name MGMT
+
+vlan 999
+ name NATIVE
 
 interface Vlan10
  ip address 10.0.10.10 255.255.255.0
@@ -51,6 +58,7 @@ interface GigabitEthernet0/2
 interface FastEthernet0/1
  switchport trunk encapsulation dot1q
  switchport trunk allowed vlan 10,20,99
+ switchport trunk native vlan 999
  switchport mode trunk
 
 ```
