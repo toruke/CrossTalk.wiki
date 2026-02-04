@@ -47,11 +47,11 @@ interface Vlan99
 ip route 0.0.0.0 0.0.0.0 10.2.99.253
 ip route 10.3.0.0 255.255.255.0 10.2.99.252
 
-interface GigabitEthernet0/1
+interface FastEthernet0/5
  switchport access vlan 99
  switchport mode access
 
-interface GigabitEthernet0/2
+interface FastEthernet0/3
  switchport access vlan 40
  switchport mode access
 
