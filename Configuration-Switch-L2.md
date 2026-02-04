@@ -51,6 +51,8 @@ vlan 10
  name GUEST
 vlan 20
  name DEV
+vlan 40
+ name DATACENTER
 vlan 100
  name DMZ
 vlan 99
@@ -71,7 +73,7 @@ ip default-gateway 10.0.99.1
 "interface pour relier les switch entre eux"
 interface range g0/1-2
  switchport mode trunk
- switchport trunk allowed vlan 10,20,99,100
+ switchport trunk allowed vlan 10,20,40,99,100
  switchport nonegotiate
  switchport trunk native vlan 999
  exit
@@ -100,6 +102,15 @@ int range fa0/13-16
  switchport port-security mac-address sticky
  exit
 
+"interface vlan 40- DATACENTER"
+int fa0/19
+ switchport mode trunk
+ switchport trunk allowed vlan 100
+ switchport nonegotiate
+ switchport trunk native vlan 999
+ exit
+
+
 "interface vlan 100 - DMZ"
 int fa0/17
  switchport mode trunk
@@ -107,6 +118,7 @@ int fa0/17
  switchport nonegotiate
  switchport trunk native vlan 999
  exit
+
 
 "interface vlan 99- MGMT"
 int range fa0/21-24
