@@ -35,7 +35,7 @@ service password-encryption
 
 spanning-tree mode rapid-pvst
 
---SSH--
+--SSH-- (obligation d'avoir un domaine pour)
 crypto key generate rsa
 1024
 ip ssh version 2
@@ -118,3 +118,4 @@ A rajouter :
 - l'ip domaine-name
 - Les ip 
 - la default gateway
+- le domaine
