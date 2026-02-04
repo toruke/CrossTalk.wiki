@@ -25,27 +25,27 @@ vlan 999
  name NATIVE
 
 interface Vlan10
- ip address 10.0.10.10 255.255.255.0
+ ip address 10.2.10.10 255.255.255.0
  no shutdown
 
 interface Vlan20
- ip address 10.0.20.10 255.255.255.0
+ ip address 10.2.20.10 255.255.255.0
  no shutdown
 
 interface Vlan100
- ip address 10.0.100.10 255.255.255.0
+ ip address 10.2.100.10 255.255.255.0
  no shutdown
 
 interface Vlan40
- ip address 10.0.4.10 255.255.255.0
+ ip address 10.2.4.10 255.255.255.0
  no shutdown
 
 interface Vlan99
- ip address 10.0.99.10 255.255.255.0
+ ip address 10.2.99.10 255.255.255.0
  no shutdown
 
-ip route 0.0.0.0 0.0.0.0 10.0.99.253
-ip route 10.0.4.0 255.255.255.0 10.0.4.2
+ip route 0.0.0.0 0.0.0.0 10.2.99.253
+ip route 10.3.0.0 255.255.255.0 10.2.99.252
 
 interface GigabitEthernet0/1
  switchport access vlan 99
