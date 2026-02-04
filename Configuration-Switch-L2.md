@@ -105,7 +105,7 @@ int range fa0/13-16
 "interface vlan 40- DATACENTER"
 int fa0/19
  switchport mode trunk
- switchport trunk allowed vlan 100
+ switchport trunk allowed vlan 40
  switchport nonegotiate
  switchport trunk native vlan 999
  exit
