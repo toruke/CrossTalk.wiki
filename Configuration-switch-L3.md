@@ -48,8 +48,10 @@ ip route 0.0.0.0 0.0.0.0 10.2.99.253
 ip route 10.3.0.0 255.255.255.0 10.2.99.252
 
 interface FastEthernet0/5
- switchport access vlan 99
- switchport mode access
+ switchport mode trunk
+ switchport trunk encapsulation dot1q
+ switchport trunk allowed vlan 10,20,99
+ switchport trunk native vlan 999
 
 interface FastEthernet0/3
  switchport access vlan 40
