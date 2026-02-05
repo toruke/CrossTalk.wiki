@@ -8,15 +8,9 @@ ip routing
 vlan 10
  name GUEST
 
-
-vlan 100
- name DMZ
-
 vlan 20
  name DEV
 
-vlan 40
- name DATACENTER
 
 vlan 99
  name MGMT
@@ -45,7 +39,7 @@ interface Vlan99
  no shutdown
 
 ip route 0.0.0.0 0.0.0.0 10.2.99.253
-ip route 10.3.0.0 255.255.255.0 10.2.99.252
+ip route 10.3.0.0 255.255.0.0 10.2.99.252
 
 interface FastEthernet0/5
  switchport mode access
