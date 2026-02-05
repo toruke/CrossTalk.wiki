@@ -22,7 +22,7 @@ LAN_USER_net: 10.2.0.0/16
 DATACENT_net: 10.3.0.0/16
 VPN_net: 10.0.3.0/24
 GUEST_net: 10.2.10.0/24
-SRV_MGMT: 10.3.0.21
+SRV_MGMT: 10.3.99.21
 ALL_SRV: DMZ_net, DATACENT_net (scraping sur tout les SRV)
 !RFC1918: ALL_LAN_net, 172.16.0.0/12, 192.168.0.0/16 (tout ce qui n'est pas une IP privée)
 SRV_R_PROXY: 10.1.0.12
