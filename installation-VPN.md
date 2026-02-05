@@ -5,7 +5,7 @@ Ce document explique comment configurer un serveur OpenVPN d’accès distant su
 
 
 ### 2. Création de l’autorité de certification (CA)
-Chemin dans l’interface : System → Certificates → Authorities → +Add
+Chemin dans l’interface : System > Certificates > Authorities > +Add
 - Nom descriptif : openvpn
 - Nom commun (Common Name) : openvpn-ca
 - Code pays : BE
@@ -16,7 +16,7 @@ Chemin dans l’interface : System → Certificates → Authorities → +Add
 
 
 ### 3. Génération du certificat du serveur OpenVPN
-Chemin : System → Certificates → Certificates → +Add/Sign (ne pas toucher au certificat HTTPS par défaut de l’interface)
+Chemin : System > Certificates > Certificates > +Add/Sign (ne pas toucher au certificat HTTPS par défaut de l’interface)
 - Nom descriptif : OpenVPN-Server
 - Autorité de certification : openvpn-ca (créée à l’étape précédente
 - Nom commun : openvpn.local
@@ -29,7 +29,7 @@ Chemin : System → Certificates → Certificates → +Add/Sign (ne pas toucher 
 
 
 ### 4. Création de la liste de révocation (CRL)
-Chemin : System → Certificates → Revocation → +Add
+Chemin : System > Certificates > Revocation > +Add
 - Autorité de certification : openvpn-ca
 - Nom descriptif : openvpn-crl
 
@@ -39,7 +39,7 @@ Chemin : System → Certificates → Revocation → +Add
 
 
 ### 5. Création de l’utilisateur VPN
-Chemin : System → User Manager → +Add
+Chemin : System > User Manager > +Add
 - Nom d’utilisateur : votre identifiant
 - Mot de passe : un mot de passe fort, d’au moins 20 caractères, conformément à la politique du projet (un mot de passe temporaire plus simple peut être utilisé pour les tests, à condition de le changer ensuite)
 - Cocher l’option : Create a user certificate
@@ -49,14 +49,14 @@ Chemin : System → User Manager → +Add
 
 
 ### 6. Installation de l’utilitaire d’exportation client OpenVPN
-Chemin : System → Package Manager → Available Packages
+Chemin : System > Package Manager > Available Packages
 - Rechercher le paquet openvpn-client-export et l’installer
 Cet outil permet d’exporter des profils .ovpn adaptés à chaque plateforme, avec les certificats et clés intégrés dans un seul fichier
 
 
 
 ### 7. Configuration du serveur OpenVPN
-Chemin : VPN → OpenVPN → Servers → +Add
+Chemin : VPN > OpenVPN > Servers > +Add
 - Description : OpenVPN-RA-SSL-UserAuth
 - Mode : Remote Access (SSL/TLS + User Auth)
 - Autorité de certification du pair : openvpn-ca
@@ -90,7 +90,7 @@ Onglet OpenVPN : autoriser le trafic depuis le réseau OpenVPN vers les lan inte
 Onglet WAN : autoriser le trafic entrant UDP vers le port configuré pour OpenVPN
 
 ### 9. Export de la configuration client
-Chemin : VPN → OpenVPN → Client Export
+Chemin : VPN > OpenVPN > Client Export
 - Si la configuration est correcte, l’utilisateur apparaît en bas de la liste
 - Choisissez l’option « Inline configuration (most clients) » pour simplifier l’usage : cela regroupe toutes les clés et certificats dans un seul fichier .ovpn
 
