@@ -107,4 +107,4 @@ Cette modification permet au client de se connecter à l’adresse IP publique e
 
 
 ## VPN inter-groupe 
-Nous avons planifiez un vpn intergroupe, cependant par manque de temps nous ne l'avons pas mis en place
+Nous avons planifiez un vpn intergroupe le choix inital était IPsec cependant après bcp de temps de configuration nous n'avons pas réussi a le faire fonctionner donc nous somme partie sur wireguard qui ne fonctionne pas non plus
