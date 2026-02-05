@@ -153,6 +153,80 @@ Suite à la réunion entre les deux groupes, les éléments suivants seront mis 
 | Schoonyans Ann-Lore      |                     |                   |                                                            |       |                |
 | Pierrard Marie      |                     |                   |                                                            |       |                |
 
+### Rapport général journalier – 04 février 2026  
+
+
+#### Contexte général
+
+La journée a été globalement complexe et peu productive en raison d’un blocage technique majeur lié à la configuration réseau sur l’environnement **Proxmox**.  
+Les difficultés rencontrées autour du **firewall** et de la gestion des **interfaces réseau** ont eu un impact direct non seulement sur la mise en place de l’**Active Directory** et du **LDAP**, mais également sur le **déploiement du service web**.
+
+En effet, l’impossibilité d’accéder correctement à l’**hyperviseur** et au **réseau de management** empêchait toute action fiable de déploiement, de test ou de validation des machines virtuelles nécessaires aux services web.
+
+
+#### 1. Organisation et réunion matinale
+
+Une réunion de lancement a permis de structurer la journée et de répartir les responsabilités par groupes :
+
+**Groupe Web / DMZ**  
+*(Sean, Emmanuel)*
+
+- Travaux sur la partie web  
+- Ajustements du site  
+- Déploiement du site  
+- Préparation de la mise en place du reverse proxy  
+
+> **À noter** : malgré l’avancement théorique sur la partie web, le déploiement effectif des services n’a pas pu être réalisé en raison de l’absence d’un accès stable à l’hyperviseur.
+
+
+**Groupe Réseau / Windows**  
+*(Marie, Barish, Rajae, Hassan, Ann-Lore, Dorian, Loyde)*
+
+- Configuration réseau  
+- Mise en place des environnements Windows  
+- Services associés :  
+  - Active Directory (AD)  
+  - LDAP  
+  - RODC  
+
+
+**Groupe Administration Proxmox / Divers**  
+*(Théo, Raisa, Nathan, Ben – secrétariat)*
+
+- Gestion et administration de l’infrastructure Proxmox  
+- Support transversal aux autres groupes  
+
+
+#### 2. Défis techniques rencontrés
+
+Le principal point de blocage concernait la **configuration du firewall**, initialement déployé avec deux interfaces réseau :
+
+- **WAN** sur `vnet0`  
+- **LAN** sur `vnet1`  
+
+Une troisième interface dédiée au **réseau de management** a ensuite été ajoutée afin d’améliorer la segmentation de l’infrastructure.
+
+Cependant, le câblage réseau au niveau de Proxmox (association prévue `vnet1 ↔ vmbr1` et `vnet2 ↔ vmbr2`) ne permettait pas d’accéder correctement à l’interface de management.
+
+Cette situation bloquait directement :
+
+- l’accès à l’hyperviseur,  
+- la création et la gestion des machines virtuelles,  
+- le déploiement des services critiques (AD, LDAP),  
+- ainsi que le déploiement et les tests du **service web** et du **reverse proxy**.
+
+
+#### 3. État d’avancement en fin de journée
+
+Lors du point de fin de journée, les avancées suivantes ont été recensées :
+
+- Installation d’un **Windows Server**  
+- Finalisation d’une **configuration réseau de niveau L3** (cf. notes techniques)  
+- Configuration des **interfaces du firewall** côté Proxmox  
+- **Accès VPN fonctionnel** sur l’hyperviseur **Hyp 1**  
+- **Accès non fonctionnel** sur **Hyp 2** → point à analyser et corriger  
+
+
 ---
 
 ## Jeudi - [05/02]
