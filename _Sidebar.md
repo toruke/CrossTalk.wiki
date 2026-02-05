@@ -11,6 +11,7 @@
 ## 🗺️ Infrastructure Réseau
 * [**04 - Topologie Réseau**](04_Topologie_Reseau)
 * [**Liste des équipements**](Liste-des-equipements)
+* [**Installation du VPN**](installation-VPN)
 
 ---
 
