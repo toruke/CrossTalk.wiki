@@ -36,6 +36,7 @@ service password-encryption
 spanning-tree mode rapid-pvst
 
 --SSH-- (obligation d'avoir un domaine pour)
+ip domaine-name crosstalk.local
 crypto key generate rsa
 1024
 ip ssh version 2
@@ -117,5 +118,5 @@ int range fa0/21-24
 </pre>
 
 
-A rajouter :
-- l'ip domaine-name (pour faire ssh)
+# Sécurisation
+
