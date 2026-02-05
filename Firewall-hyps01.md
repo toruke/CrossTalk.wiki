@@ -60,34 +60,17 @@ SNMP: 161
 
 ### WAN
 
-Ordre | Source | Direction | Port | Action
---|--|--|--|--
-1| * | -> SRV_R_PROXY | WEB | ALLOW
-2| * | -> SRV_MAIL | TCP 25 | ALLOW
-3| * | -> SRV_FTP | FILE_TRANS |ALLOW
+<img width="1307" height="402" alt="image" src="https://github.com/user-attachments/assets/57abddf4-400e-4529-ad31-61f6fc233598" />
 
 ### DMZ 
 
-Ordre | Source | Direction | Port | Action| Commentaires
---|--|--|--|--|--
-1| DMZ_net | -> DNS_dmz | UDP 53 | ALLOW |
-1| DNS_dmz | -> DNS_int |UDP 53| ALLOW |
-2| SRV_R_PROXY | -> SRV_DATA_SQL | DB_PSQL |  ALLOW |
-3| SRV_MAIL | -> SRV_DC | AUTH_DIRECTORY | ALLOW |
-4| DMZ_net | -> SRV_MGMT | LOKI | ALLOW | envoie de logs
-5| DMZ_net | -> !RFC1918 | * | ALLOW| accès internet
+<img width="1302" height="376" alt="image" src="https://github.com/user-attachments/assets/5cf913d0-812b-4e28-8fbb-8c69c32cbbcf" />
 
 
  
 ### LAN
 
-Ordre | Source | Direction | Port | Action | Commentaires
---|--|--|--|--|--
-1| LAN_USER_net | -> SRV_MAIL | MAIL | ALLOW |
-2| LAN_USER_net | -> FILE_SRV | SMB_FS | ALLOW | accès fichiers
-3| LAN_USER_net |-> SRC_PROXY | WEB | ALLOW |
-4| MGMT_net | -> SRV_MGMT | ADMIN_WEB | ALLOW |
-5|MGMT_net | ALL_SRV | WINDOWS_REMOTE, SSH
+<img width="1142" height="1241" alt="image" src="https://github.com/user-attachments/assets/f55c6ded-beaa-479b-9421-eff06f15e684" />
 
 
 
