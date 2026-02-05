@@ -3,36 +3,6 @@
 
 ---
 
-## Légende des Types de Tâche
-*   **DEV** : Développement
-*   **DES** : Design
-*   **TEST** : Test / QA
-*   **REU** : Réunion
-*   **DOC** : Documentation
-*   **ADM** : Administrative
-*   **SUP** : Support / Maintenance
-*   **FOR** : Formation
-
----
-
-## Lundi - [02/02]
-
-| Personne         | Tâche (Titre court) | Heure (Début-Fin) | Détails / Notes                                            | Type  | Statut (✓/→/!) |
-|------------------|---------------------|-------------------|------------------------------------------------------------|-------|----------------|
-| Ozcelik Baris       |                     |                   |                                                            |       |                |
-| Bouziani Rajae       |                     |                   |                                                            |       |                |
-| Brico Nathan       |                     |                   |                                                            |       |                |
-| Cahuzac Théo      |                     |                   |                                                            |       |                |
-| Narcisi Emmanuel       |                     |                   |                                                            |       |                |
-| Diallo Alhssanesanée       |                     |                   |                                                            |       |                |
-| Kwizeria Dorian       |                     |                   |                                                            |       |                |
-| Macedone Raisa-Andreea       |    TOPOLOGIE      |       14-17            |     schéma logique et physique                 |   DES    |      →          |
-| Mayala-Luneko Loyde       |                     |                   |                                                            |       |                |
-| Arens Benjamin      |                     |                   |                                                            |       |                |
-| Vergauwen Sean      |                     |                   |                                                            |       |                |
-| Schoonyans Ann-Lore      |                     |                   |                                                            |       |                |
-| Pierrard Marie      |                     |                   |                                                            |       |                |
-
 ### Rapport générale journalier  02 février 2026 
 
 Pour bien démarrer le projet, nous avons commencé par définir nos règles de fonctionnement à travers une charte de groupe. Ce document nous a permis de fixer les horaires et la répartition des rôles pour la semaine. Nous avons également validé notre identité : notre groupe s’appelle désormais **Crosstalk.** Dans la foulée, nous avons créé notre logo et fait l’acquisition d'un nom de domaine dédié acquis dans OVH.
@@ -62,23 +32,6 @@ Une réflexion est également en cours sur la création d'une forêt Active Dire
 ---
 
 ## Mardi - [03/02]
-
-| Personne         | Tâche (Titre court) | Heure (Début-Fin) | Détails / Notes                                            | Type  | Statut (✓/→/!) |
-|------------------|---------------------|-------------------|------------------------------------------------------------|-------|----------------|
-| Ozcelik Baris       |                     |                   |                                                            |       |                |
-| Bouziani Rajae       |                     |                   |                                                            |       |                |
-| Brico Nathan       |                     |                   |                                                            |       |                |
-| Cahuzac Théo       |                     |                   |                                                            |       |                |
-| Narcisi Emmanuel       |                     |                   |                                                            |       |                |
-| Diallo Alhssanesanée       |                     |                   |                                                            |       |                |
-| Kwizeria Dorian       |                     |                   |                                                            |       |                |
-| Macedon Raisa-Andreea       |        CONFIG CONNEXION SWITCH & TOPO LOGIQUE PHYSIQUE    |         8-11 & 13:30-17 |           |   SUP & DES    |   ✓             |
-| Mayala-Luneko Loyde       |                     |                   |                                                            |       |                |
-| Arens Benjamin      |                     |                   |                                                            |       |                |
-| Vergauwen Sean      |                     |                   |                                                            |       |                |
-| Schoonyans Ann-Lore      |                     |                   |                                                            |       |                |
-| Pierrard Marie      |                     |                   |                                                            |       |                |
-
 
 ### Rapport général journalier du 03 février 2026
 
@@ -136,22 +89,6 @@ Suite à la réunion entre les deux groupes, les éléments suivants seront mis 
 
 
 ## Mercredi - [04/02]
-
-| Personne         | Tâche (Titre court) | Heure (Début-Fin) | Détails / Notes                                            | Type  | Statut (✓/→/!) |
-|------------------|---------------------|-------------------|------------------------------------------------------------|-------|----------------|
-| Ozcelik Baris       |                     |                   |                                                            |       |                |
-| Bouziani Rajae       |                     |                   |                                                            |       |                |
-| Brico Nathan       |                     |                   |                                                            |       |                |
-| Cahuzac Théo       |                     |                   |                                                            |       |                |
-| Narcisi Emmanuel       |                     |                   |                                                            |       |                |
-| Diallo Alhssanesanée       |                     |                   |                                                            |       |                |
-| Kwizeria Dorian       |                     |                   |                                                            |       |                |
-| Macedone Raisa-Andreea       |                     |                   |                                                            |       |                |
-| Mayala-Luneko Loyde       |                     |                   |                                                            |       |                |
-| Arens Benjamin      |                     |                   |                                                            |       |                |
-| Vergauwen Sean      |                     |                   |                                                            |       |                |
-| Schoonyans Ann-Lore      |                     |                   |                                                            |       |                |
-| Pierrard Marie      |                     |                   |                                                            |       |                |
 
 ### Rapport général journalier – 04 février 2026  
 
@@ -229,22 +166,6 @@ Lors du point de fin de journée, les avancées suivantes ont été recensées :
 ---
 
 ## Jeudi - [05/02]
-
-| Personne         | Tâche (Titre court) | Heure (Début-Fin) | Détails / Notes                                            | Type  | Statut (✓/→/!) |
-|------------------|---------------------|-------------------|------------------------------------------------------------|-------|----------------|
-| Ozcelik Baris       |                     |                   |                                                            |       |                |
-| Bouziani Rajae       |                     |                   |                                                            |       |                |
-| Brico Nathan       |                     |                   |                                                            |       |                |
-| Cahuzac Théo       |                     |                   |                                                            |       |                |
-| Narcisi Emmanuel       |                     |                   |                                                            |       |                |
-| Diallo Alhssanesanée       |                     |                   |                                                            |       |                |
-| Kwizeria Dorian       |                     |                   |                                                            |       |                |
-| Macedone Raisa-Andreea       |                     |                   |                                                            |       |                |
-| Mayala-Luneko Loyde       |                     |                   |                                                            |       |                |
-| Arens Benjamin      |                     |                   |                                                            |       |                |
-| Vergauwen Sean      |                     |                   |                                                            |       |                |
-| Schoonyans Ann-Lore      |                     |                   |                                                            |       |                |
-| Pierrard Marie      |                     |                   |                                                            |       |                |
 
 ---
 
