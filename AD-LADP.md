@@ -13,7 +13,7 @@ Objectifs :
 * Application de stratégies de sécurité via GPO
 * Configuration du service de temps (NTP)
 
-2. Architecture réseau
+### 2. Architecture réseau
 
 Contrôleur de domaine :
 
@@ -22,7 +22,7 @@ Contrôleur de domaine :
 * Rôle : Active Directory, DNS
 * DNS préféré : 10.3.0.16/24
 
-3. Création du domaine
+### 3. Création du domaine
 
 Le domaine Active Directory suivant a été créé :
 Nom du domaine : crosstalk.be
@@ -33,7 +33,7 @@ Rôles installés sur le serveur :
 * DNS Server
 * Gestion des stratégies de groupe
 
-4. Organisation logique (OU et groupes)
+### 4. Organisation logique (OU et groupes)
 
 Unités d’organisation créées :
 
@@ -52,13 +52,13 @@ Groupes de sécurité globaux :
 
 Chaque utilisateur est placé dans l’OU correspondant à son service et ajouté au groupe approprié.
 
-5. Comptes utilisateurs
+### 5. Comptes utilisateurs
 
 Un compte a été créé pour chaque membre du groupe projet afin de permettre la connexion au domaine.
 
 Les utilisateurs invités ne disposent pas de dossier personnel.
 
-6. Mise en place des Home Directories
+### 6. Mise en place des Home Directories
 
 Dossier racine créé sur le serveur :
 D:\Homes
@@ -73,7 +73,7 @@ Chemin : \DC1\Homes$%username%
 
 Un dossier personnel est créé automatiquement pour chaque utilisateur, il est monté comme lecteur H et les permissions sont appliquées automatiquement
 
-7. Dossiers partagés par département
+### 7. Dossiers partagés par département
 
 Arborescence créée :
 D:\Partages
@@ -98,7 +98,7 @@ Exemple dossier IT :
 
 Le même principe a été appliqué à chaque service.
 
-8. Partage commun
+### 8. Partage commun
 
 Dossier :
 D:\Partages\Commun
@@ -110,11 +110,11 @@ Droits :
 
 Ce dossier permet l’échange de fichiers entre tous les départements.
 
-9. Accès global pour la direction
+### 9. Accès global pour la direction
 
 Le groupe GG_Direction dispose du droit Lecture sur tous les dossiers partagés afin de pouvoir consulter l’ensemble des informations sans pouvoir les modifier.
 
-10. Gestion des droits du service informatique
+### 10. Gestion des droits du service informatique
 
 Deux niveaux ont été définis :
 
@@ -128,7 +128,7 @@ GG_IT_Admins :
 * Contrôle total sur les dossiers IT et Documentation_IT
 * Membres du groupe Administrateurs du domaine
 
-11. Stratégies de groupe (GPO)
+### 11. Stratégies de groupe (GPO)
 
 Deux GPO principales ont été mises en place :
 
@@ -162,7 +162,7 @@ gpupdate /force
 w32tm /query /status
 
 
-13. Tests et validations
+### 13. Tests et validations
 
 Les tests suivants ont été réalisés :
 
