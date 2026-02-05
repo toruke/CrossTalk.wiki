@@ -155,7 +155,6 @@ Suite à la réunion entre les deux groupes, les éléments suivants seront mis 
 
 ### Rapport général journalier – 04 février 2026  
 
-
 #### Contexte général
 
 La journée a été globalement complexe et peu productive en raison d’un blocage technique majeur lié à la configuration réseau sur l’environnement **Proxmox**.  
