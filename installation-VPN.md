@@ -107,4 +107,81 @@ Cette modification permet au client de se connecter à l’adresse IP publique e
 
 
 ## VPN inter-groupe 
-Nous avons planifiez un vpn intergroupe le choix inital était IPsec cependant après bcp de temps de configuration nous n'avons pas réussi a le faire fonctionner donc nous somme partie sur wireguard qui ne fonctionne pas non plus
+Nous avons planifiez un vpn intergroupe le choix inital était IPsec cependant nous n'avons pas réussi à le configuré.
+
+Nous avons suivi le tuto de netgate : https://docs.netgate.com/pfsense/en/latest/recipes/ipsec-s2s-psk.html
+
+La configuration d'un IPsec se fait en 2 partie, d'abord on doit "monter" le tunnel vpn et ensuite nous pourront décrire vers quel réseau nous allons, etc.
+**Bien faire attention a ce que tous soit identique (presque tous, il y à quelques changement à faire) entre les deux sites**
+
+
+## Configuration du site A
+
+### phase 1
+
+Dans pfsense : VPN > IPsec > tunnel >"add p1"
+
+- Description : « tunnel to site D »
+- Key Exchange : IKEv2 (si possible)
+- Interface : WAN
+- Remote Gateway : 193.190.65.86 (ip public du site a joindre)
+- Authentification : Mutual PSK
+- Clé pré-partagée : cliquer sur générer 
+- Chiffrement : AES-256, Hash SHA256, DH Group 14
+- Durée de vie (Life Time) : 28800 sec
+
+Options avancées :
+- Child SA Close Action : Restart/Reconnect
+- Dead Peer Detection : checked 
+
+
+### Phase 2 (IPsec)
+
+Dans pfsense : VPN > IPsec > tunnel > Ajouter P2
+- Description : Exemple réseau LAN
+- Mode : Tunnel IPv4
+- Réseau local : LAN Subnet
+- Réseau distant : 192.168.1.0/24
+- Protocole : ESP
+- Chiffrement : AES256-GCM
+- PFS : DH Group 14 
+- Life Time : 3600 sec
+- Enregistrer puis Appliquer les changements
+
+### Règles Firewall
+Autoriser le trafic entrant depuis le sous-réseau distant (192.168.1.0/24) vers le LAN local, mettre une règle simple et renforcer plus tard
+
+
+## Configuration du site B
+Procéder de la même manière que Site A.
+
+Modifications principales :
+- Description P1 : « ExampleCo Austin Office »
+- Remote Gateway : 198.51.100.3
+- Life Time P1 : 31680 sec (10 % plus long que Site A)
+- Child SA Start Action : None (Responder Only)
+- Child SA Close Action : Close Connection
+- Phase 2 réseau distant : 10.3.0.0/24
+- Life Time P2 : 5400 sec (10 % plus long que Site A)
+
+Ajouter les règles firewall pour autoriser le trafic depuis Site A vers Site B.
+
+### Vérification du tunnel
+
+Dans pfsense : Status > IPsec pour vérifier si le tunnel est Established.
+
+Si non, tester avec un ping sur le réseau distant ou cliquer sur Connect VPN.
+Consulter les logs IPsec si nécessaire (Status > System Logs).
+
+Etant donnée que le pfsense est derrière un routeur qui s'occupe de la NAT, il faut faire en sorte qu'il forward les paquets destiné au pfsense.
+Pour ce faire il faut aller sur le routeur et faire en sorte que les paquets avec comme port 4500 (NAT-T) et 500 (IKE) soit redirigé vers le firewall comme sur la photo ci-dessous.
+
+
+<img width="790" height="139" alt="Capture d&#39;écran 2026-02-05 154626" src="https://github.com/user-attachments/assets/18b6dafd-c6cf-4430-9470-bb1c25e0b651" />
+
+
+***
+
+Cependant nous n'avons pas réussi a faire fonctionner le VPN, les logs semblent montrer qu'il y à une négociation de connexion suivi d'échec. Ca peut indiquer une mauvaise configuration. De plus sur notre routeur nous avons eux ces messages d'erreurs : "FastEthernet0/0 : the fragment table has reached its maximum threshold 16"
+
+En rassemblant ces différents indices, je suppose que la configuration de l'IPsec de notre coté à été mal configuré ce qui en résulte a plusieurs erreur. cependant suite à un manque de temps nous avons décidé de ne pas continuer et de porter notre attention sur des services plus important.
