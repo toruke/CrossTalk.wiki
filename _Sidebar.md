@@ -40,4 +40,4 @@
 
 ---
 ## 🔗 Liens Utiles
-* [[Repository GitHub](https://github.com/toruke/CrossTalk)](https://github.com/toruke/CrossTalk)
+* [Repository GitHub](https://github.com/toruke/CrossTalk)
