@@ -248,24 +248,3 @@ Lors du point de fin de journée, les avancées suivantes ont été recensées :
 
 ---
 
-## Vendredi - [06/02]
-
-| Personne         | Tâche (Titre court) | Heure (Début-Fin) | Détails / Notes                                            | Type  | Statut (✓/→/!) |
-|------------------|---------------------|-------------------|------------------------------------------------------------|-------|----------------|
-| Ozcelik Baris       |                     |                   |                                                            |       |                |
-| Bouziani Rajae       |                     |                   |                                                            |       |                |
-| Brico Nathan       |                     |                   |                                                            |       |                |
-| Cahuzac Théo       |                     |                   |                                                            |       |                |
-| Narcisi Emmanuel       |                     |                   |                                                            |       |                |
-| Diallo Alhssanesanée       |                     |                   |                                                            |       |                |
-| Kwizeria Dorian       |                     |                   |                                                            |       |                |
-| Macedone Raisa-Andreea       |                     |                   |                                                            |       |                |
-| Mayala-Luneko Loyde       |                     |                   |                                                            |       |                |
-| Arens Benjamin      |                     |                   |                                                            |       |                |
-| Vergauwen Sean      |                     |                   |                                                            |       |                |
-| Schoonyans Ann-Lore      |                     |                   |                                                            |       |                |
-| Pierrard Marie      |                     |                   |                                                            |       |                |
-
----
-**Notes générales de la semaine :**
->  [Espace pour les notes d'équipe, points de blocage, succès, etc.]
