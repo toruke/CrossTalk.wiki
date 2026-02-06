@@ -22,6 +22,11 @@ Contrôleur de domaine :
 * Rôle : Active Directory, DNS
 * DNS préféré : 10.3.0.16/24
 
+* Nom : DC2
+* Adresse IP : 10.3.0.17/24
+* Rôle : Active Directory, DNS
+* DNS préféré : 10.3.0.16/24
+
 ### 3. Création du domaine
 
 Le domaine Active Directory suivant a été créé :
@@ -160,6 +165,10 @@ Configuration du service de temps :
 Vérification effectuée via les commandes :
 gpupdate /force
 w32tm /query /status
+
+### 12. DC 2
+
+Le DC secondaire a été créé comme le DC primaire avec le DNS redirigé vers le premier. Il a été promu et si le premier DC tombe le DC secondaire pourra reprendre le relais.
 
 
 ### 13. Tests et validations
