@@ -43,5 +43,9 @@
 * [**AD/LADP**](jump server)
 
 ---
+## Monitoring et Supervision
+* [**Loki et Prometheus**](https://github.com/toruke/CrossTalk/wiki/Monitoring-et-Supervision)
+
+---
 ## 🔗 Liens Utiles
 * [Repository GitHub](https://github.com/toruke/CrossTalk)
