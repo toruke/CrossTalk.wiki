@@ -167,5 +167,64 @@ Lors du point de fin de journée, les avancées suivantes ont été recensées :
 
 ## Jeudi - [05/02]
 
+### Rapport générale journalier  05 février 2026 
+
+#### Travail à réaliser dans la journée
+
+Les objectifs définis pour cette journée étaient les suivants :
+* Mettre en place un VPN pour l’Hyperviseur 2
+* Séparer les VLANs et attribuer les adresses IP correspondantes
+* Permettre le déploiement du site
+* Mettre en place un RODC (Read Only Domain Controller) sur Windows Server
+* Débuter la configuration du monitoring : Assurer la connectivité Internet vers l’Hyperviseur 2 afin de permettre l’accès aux machines (serveur, monitoring, DC)
+* Effectuer du troubleshooting sur le routeur
+* Obtenir un certificat SSL (HTTPS) via la certification CC/Lab
+
+#### Avancement de la journée
+
+L’avancement a été partiel. Plusieurs objectifs ont pu être atteints, tandis que d’autres ont rencontré des blocages techniques liés principalement à la connectivité réseau et à l’adressage IP.
+
+#### Travaux réalisés
+
+* Mise en place du VPN :
+ Le VPN a été configuré avec succès et fonctionne correctement en local.
+
+* Déploiement local du site :
+ Le déploiement du site a été réalisé et fonctionne en environnement local.
+
+* Mise en place du RODC :
+ Le contrôleur de domaine en lecture seule fonctionne correctement.
+ Le proxy associé est également opérationnel.
+
+* Connectivité de l’Hyperviseur 2 :
+Une connectivité partielle a été établie, permettant l’accès à certaines machines.
+
+* **Monitoring :** Début de la configuration du serveur de monitoring avec Prometheus et Grafana.
+L’outil Loki n’a malheureusdment pas encore été mis en place.
+
+* **Troubleshooting :** Des actions de diagnostic ont été menées sur le routeur afin d’identifier les problèmes de connectivité.
+
+* **Premier contrôleur de domaine (DC) :** Configuration de l’Active Directory
+
+* **Mise en place de certaines GPO :** Travaux non réalisés ou partiellement réalisés
+
+* **Accès au site depuis le réseau interne :** L’accès au site depuis l’interne ne fonctionne pas encore.
+
+* **Finalisation de la séparation complète des VLANs et de l’attribution IP :** Des problèmes d’adressage (notamment liés au DHCP) ont empêché une finalisation propre.
+
+* **Services utilisateurs sur le DC :** La mise en place des Home Directory pour les utilisateurs a rencontré des blocages et des problèmes ont également été constatés sur le partage de documents
+
+* **Certificat HTTPS** : Le certificat SSL n’a pas encore pu être obtenu.
+
+#### Problèmes rencontrés
+
+Un problème principal a été identifié au niveau du DHCP et de l’adressage IP.
+Des incohérences entre les VLANs, le switch L3 et le firewall ont provoqué des conflits d’adresses, ce qui a impacté : la connectivité interne, l’accès au site, et le bon fonctionnement de certains services réseau.
+Ces conflits ont rendu certaines configurations impossibles ou instables.
+
+### Collaboration Multinationale (Groupe D): 
+
+Dans le cadre de la collaboration avec l’autre groupe, une tentative de mise en place d’un tunnel VPN intersites a été réalisée. Cependant, celle-ci n’a pas pu aboutir.
+
 ---
 
