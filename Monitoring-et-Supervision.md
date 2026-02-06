@@ -66,6 +66,9 @@ Méthodologie utilisée pour installer et configurer les agents de collecte sur 
 *   **b) Configuration de l’Agent de Logs (Promtail)**
     La configuration a été adaptée pour répondre aux contraintes spécifiques de Debian/Proxmox, notamment l'absence du fichier `/var/log/syslog` par défaut.
     *   **Fichier** : `/etc/promtail/config.yml`
+
+    <img width="1078" height="565" alt="image" src="https://github.com/user-attachments/assets/cdf14be2-42cf-4221-8bbb-509d403022a9" />
+
     *   **Collecte Dynamique** : Utilisation du module `journal` pour lire directement le `journald` de systemd, évitant ainsi la dépendance à des fichiers textes statiques.
     *   **Gestion du Flux** : Le client pointe vers l'IP du serveur de monitoring (10.3.0.19) sur le port 3100.
     *   **Optimisation Temporelle** : Le paramètre `max_age` a été réduit à 1h pour forcer l'ingestion immédiate des nouveaux logs et éviter les erreurs de rejet liées à des horodatages trop anciens.
@@ -75,6 +78,9 @@ Méthodologie utilisée pour installer et configurer les agents de collecte sur 
 *   **c) Création et Automatisation du Service**
     Pour garantir la persistance des agents après un redémarrage de l'hyperviseur, des fichiers de service systemd ont été créés.
     *   **Fichier** : `/etc/systemd/system/promtail.service`
+    
+    <img width="978" height="313" alt="image" src="https://github.com/user-attachments/assets/4d087d62-9ab5-4817-a1ca-228f13355362" />
+
     *   **Exécution** : Le service est lancé sous l'utilisateur `root` pour garantir les privilèges de lecture sur les journaux de sécurité du système.
     *   **Commandes de déploiement** :
         1.  `systemctl daemon-reload` : Prise en compte du nouveau service.
