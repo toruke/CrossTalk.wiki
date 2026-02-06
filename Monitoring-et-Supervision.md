@@ -95,6 +95,9 @@ Méthodologie utilisée pour installer et configurer les agents de collecte sur 
 L'infrastructure de supervision s'appuie sur Prometheus pour collecter des données de performance (métriques) sur l'ensemble du parc. Contrairement à Loki, Prometheus utilise un mécanisme de "Pull" : c'est le serveur central (SRV-MNT) qui interroge à intervalle régulier les agents installés sur les machines cibles pour récupérer leurs statistiques (CPU, RAM, Disque, Réseau).
 
 **1. Fichier de configuration serveur (`/etc/prometheus/prometheus.yml`)**
+
+<img width="1289" height="906" alt="image" src="https://github.com/user-attachments/assets/aeb4da91-4049-4fa1-a917-5fc38482b825" />
+
 Le fichier définit les "jobs" de collecte. Chaque job contient les adresses IP des cibles à surveiller.
 *   Job `proxmox` : Cible les deux hyperviseurs (10.1.1.10 et 10.2.2.10).
 *   Job `dmz_servers` : Cible les serveurs en zone isolée (10.4.4.10).
