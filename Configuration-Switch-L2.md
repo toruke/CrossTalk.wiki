@@ -20,7 +20,8 @@ Lorsqu'on appuie sur open on à accès au switch
 
 # Configuration du Switch L2-01
 
-<pre>en
+<pre>
+en
 conf t
 hostname L2-01
 no ip domain-lookup
